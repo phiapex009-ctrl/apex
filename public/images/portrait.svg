@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="A figure in low golden light">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#0c0d11"/>
+      <stop offset="0.55" stop-color="#08090c"/>
+      <stop offset="1" stop-color="#040405"/>
+    </linearGradient>
+    <radialGradient id="key" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e7c98d" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#c8a15c" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#c8a15c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#f0d9a8" stop-opacity="0.75"/>
+      <stop offset="0.6" stop-color="#c8a15c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c8a15c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0a0d"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <filter id="blur40" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="blur8" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#wall)"/>
+
+  <ellipse cx="250" cy="330" rx="520" ry="520" fill="url(#key)" filter="url(#blur40)"/>
+  <path d="M120 0 L330 0 L470 1200 L260 1200 Z" fill="#e7c98d" opacity="0.03" filter="url(#blur40)"/>
+
+  <g fill="#040406">
+    <ellipse cx="468" cy="566" rx="116" ry="146"/>
+    <path d="M452 686h34v78h-34z"/>
+    <path d="M112 1200c26-214 150-338 292-386h126c142 48 266 172 292 386z"/>
+  </g>
+
+  <g fill="none" stroke="url(#rimLight)" stroke-linecap="round" filter="url(#blur8)">
+    <path d="M112 1200c26-214 150-338 292-386" stroke-width="4"/>
+    <path d="M468 420c-64 0-112 60-116 146" stroke-width="4"/>
+    <path d="M452 686c-4 26-6 52-6 78" stroke-width="3"/>
+  </g>
+
+  <rect x="0" y="1060" width="900" height="140" fill="url(#floor)" opacity="0.85"/>
+  <rect width="900" height="1200" filter="url(#grain)" opacity="0.07"/>
+</svg>

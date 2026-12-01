@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1350" role="img" aria-label="Book cover: Ego Takes You Where Potential Can’t. by Utkarsh Kashyap">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a0a0d"/>
+      <stop offset="0.45" stop-color="#0d0d12"/>
+      <stop offset="1" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="cGlow" cx="0.5" cy="0.36" r="0.62">
+      <stop offset="0" stop-color="#c8a15c" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#c8a15c" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c8a15c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c8a15c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e7c98d" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#c8a15c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cNoise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1350" fill="url(#cover)"/>
+  <rect width="900" height="1350" fill="url(#cGlow)"/>
+
+  <rect x="48" y="48" width="804" height="1254" fill="none" stroke="#c8a15c" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="62" y="62" width="776" height="1226" fill="none" stroke="#c8a15c" stroke-opacity="0.16"/>
+
+  <text x="450" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" letter-spacing="13" fill="#c8a15c" fill-opacity="0.9">APEX</text>
+  <line x1="330" y1="212" x2="570" y2="212" stroke="url(#goldRule)" stroke-width="1"/>
+
+  <text x="450" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="196" letter-spacing="16" fill="#f3ede1">EGO</text>
+
+  <line x1="150" y1="556" x2="750" y2="556" stroke="url(#goldRule)" stroke-width="1"/>
+
+  <text x="450" y="646" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="7" fill="#f3ede1" fill-opacity="0.94">TAKES YOU WHERE</text>
+  <text x="450" y="716" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="7" fill="#c8a15c">POTENTIAL CAN’T.</text>
+
+  <g opacity="0.75">
+    <path d="M450 800 l10 10 -10 10 -10 -10 z" fill="#c8a15c"/>
+  </g>
+
+  <line x1="150" y1="880" x2="750" y2="880" stroke="url(#goldRule)" stroke-width="1"/>
+
+  <text x="450" y="944" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="9" fill="#f3ede1" fill-opacity="0.55">A PHILOSOPHY OF BECOMING</text>
+
+  <text x="450" y="1206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="11" fill="#f3ede1" fill-opacity="0.9">UTKARSH KASHYAP</text>
+  <line x1="370" y1="1240" x2="530" y2="1240" stroke="url(#goldRule)" stroke-width="1"/>
+
+  <rect width="900" height="1350" filter="url(#cNoise)" opacity="0.06"/>
+</svg>
